@@ -1,1 +1,1 @@
-* 2024-09-25 ET-Data kick off meeting
+* [2024-09-25](https://github.com/wmo-im/et-data/wiki/2024.09.25.et.data) ET-Data kick off meeting
