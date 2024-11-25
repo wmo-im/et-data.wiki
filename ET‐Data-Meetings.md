@@ -1,1 +1,0 @@
-* 2024-09-25 - ET-Data kickoff meeting
