@@ -6,6 +6,6 @@
 * [2024-11-13](https://github.com/wmo-im/tt-tdcf/wiki/2024.11.13.tt.tdcf) 13-15 UTC
 * [2024-12-03](https://github.com/wmo-im/et-data/wiki/2024.12.03.et.data) 13-15 UTC
 * [2024-12-04](https://github.com/wmo-im/et-data/wiki/2024.12.04.et.data) 13-15 UTC
-* 2025-01-14 13-15 UTC
-* 2025-01-15 13-15 UTC
+* [2025-01-14](https://github.com/wmo-im/et-data/wiki/2025.01.14.et.data) 13-15 UTC
+* [2025-01-15](https://github.com/wmo-im/et-data/wiki/2025.01.15.et.data) 13-15 UTC
 
