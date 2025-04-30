@@ -11,8 +11,7 @@
 
 ## FT2025-2 meetings
 * [2025-04-08](https://github.com/wmo-im/et-data/wiki/2025.04.08.et.data) 13-14h30 UTC
-* 2025-04-27 13-15 UTC
-* 2025-04-28 13-15 UTC
+* [2025-04-30](https://github.com/wmo-im/et-data/wiki/2025.04.30.et.data) 13-14h30 UTC
 * 2025-05-27 13-15 UTC
 * 2025-05-28 13-15 UTC
 * 2025-06-10 13-15 UTC
