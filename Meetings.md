@@ -18,3 +18,10 @@
 
 ## FT2026-1 meetings
 * [2025-09-16](https://github.com/wmo-im/et-data/wiki/2025.09.16.et.data) 14-15 UTC
+* [2025-10-07 and 2025-10-08](https://github.com/wmo-im/et-data/wiki/2025.10.07.et.data)
+* [2025-11-04 and 2025-11-05](https://github.com/wmo-im/et-data/wiki/2025.11.04.et.data)
+* [2025-12-09 and 2025-12-10](https://github.com/wmo-im/et-data/wiki/2025.12.09.et.data)
+* [2026-01-13 and 2026-01-14](https://github.com/wmo-im/et-data/wiki/2026.01.13.et.data)
+
+
+
