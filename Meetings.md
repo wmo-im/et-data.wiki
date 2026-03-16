@@ -24,7 +24,7 @@
 * [2026-01-13 and 2026-01-14](https://github.com/wmo-im/et-data/wiki/2026.01.13.et.data)
 * [2026-02-03](https://github.com/wmo-im/et-data/wiki/2026.02.03.et.data)
 
-## FT2026-1 meetings
+## FT2026-2 meetings
 * [2026-02-25](https://github.com/wmo-im/et-data/wiki/2026.02.25.et.data)
 * [2026-03-17 and 2026-03-18](https://github.com/wmo-im/et-data/wiki/2026.03.17.et.data)
 
