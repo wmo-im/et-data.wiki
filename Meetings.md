@@ -1,6 +1,6 @@
 ## FT2027-1 meetings
 * [2026-10-01](https://github.com/wmo-im/et-data/wiki/2026.10.01.et.data)
-* 2026-10-20 and 2026-10-22
+* [2026-10-20 and 2026-10-22](https://github.com/wmo-im/et-data/wiki/2026.10.20.et.data)
 * 2026-11-10 and 2026-11-11
 * 2026-12-01 and 2026-12-02
 * 2027-01-12
